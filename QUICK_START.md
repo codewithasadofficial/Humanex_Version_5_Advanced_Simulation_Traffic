@@ -1,0 +1,58 @@
+# ⚡ Quick Start - ADVANCED-BOT
+
+## 🚀 Running the Application
+
+### Step 1 – Install Dependencies (optional)
+
+**Windows:**
+```bat
+INSTALL.bat
+```
+
+**Linux/macOS:**
+```bash
+chmod +x INSTALL.sh && ./INSTALL.sh
+```
+
+> `RUN.bat` / `RUN.sh` now performs this setup automatically on first launch, so this step is optional.
+
+### Step 2 – Start the Bot
+
+**Windows:**
+```bat
+RUN.bat
+```
+
+**Linux/macOS:**
+```bash
+./RUN.sh
+```
+
+Or run directly with Python:
+```bash
+python advanced_bot.py
+```
+
+---
+
+## 🔨 Build an Executable
+
+To create a single portable executable:
+
+**Windows:**
+```bat
+build.bat
+```
+
+**Linux/macOS:**
+```bash
+chmod +x build.sh && ./build.sh
+```
+
+The resulting executable will be at `dist/advanced_bot` (or `dist/advanced_bot.exe` on Windows).
+
+---
+
+## 🔧 Need Help?
+
+See [README.md](README.md) for full documentation.
